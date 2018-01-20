@@ -10,6 +10,7 @@
 
 ** Add you new Software to [csv] (HBCD/Programs/HBCDMenu.csv
 )
+ > https://github.com/HBCD/Programs
 
  -- NameNewSoftware
 
